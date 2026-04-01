@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Literary Lantern</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Lora:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="homepage.css" />
+  </head>
+  <body>
+    <!-- ============================================================
+     NAV
+     ============================================================ -->
+    <nav>
+      <a href="#home" class="nav-logo">
+        <span class="nav-flame">
+          <img src="OFFICIAL LOGO.png" alt="Litlan Logo" />
+        </span>
+        The Literary Lantern
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+        <li><a href="#archive">Archive</a></li>
+        <li><a href="#calendar">Calendar</a></li>
+        <li><a href="#membership">Membership</a></li>
+        <li>
+          <a
+            href="javascript:void(0)"
+            onclick="openAdmin()"
+            style="color: var(--ink-l); font-size: 0.72rem"
+            >⚙ Admin</a
+          >
+        </li>
+        <li>
+          <a
+            href="https://forms.gle/eLTVVYQGRGj2C8AK8"
+            target="_blank"
+            class="nav-cta"
+            >Join Us</a
+          >
+        </li>
+      </ul>
+
+      <button
+        class="hamburger"
+        onclick="document.getElementById('nav-links').classList.toggle('open')"
+        aria-label="Menu"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+
+    <!-- ============================================================
+     HERO
+     ============================================================ -->
+    <section id="home">
+      <div class="hero-l">
+        <span class="eyebrow">Est. 2025 · Kathmandu</span>
+        <h1 class="hero-title">The <em>Literary</em><br />Lantern</h1>
+        <p class="hero-sub">
+          A club where readers, thinkers and dreamers find solace. Sessions
+          twice a month, every Saturday.
+        </p>
+        <div class="pill-row">
+          <span class="pill py">📅 Every other Saturday</span>
+          <span class="pill pp">📖 Sessions &amp; Events</span>
+          <span class="pill ppk">🌸 Open to all</span>
+          <span class="pill pb">✉️ Newsletter</span>
+        </div>
+        <div class="btn-row">
+          <a
+            href="https://forms.gle/eLTVVYQGRGj2C8AK8"
+            target="_blank"
+            class="btn-p"
+            >Join Litlan →</a
+          >
+          <a href="#newsletter" class="btn-o">Read Newsletter</a>
+        </div>
+      </div>
+
+      <div class="hero-r">
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 28px;
+            width: 100%;
+            max-width: 300px;
+            position: relative;
+            z-index: 1;
+          "
+        >
+          <div style="position: relative">
+            <div
+              style="
+                width: 180px;
+                height: 180px;
+                border-radius: 50%;
+                overflow: hidden;
+                border: 3px solid var(--yellow);
+                box-shadow:
+                  0 0 0 6px rgba(245, 197, 24, 0.15),
+                  0 12px 40px rgba(0, 0, 0, 0.12);
+              "
+            >
+              <img
+                src="OFFICIAL LOGO.png"
+                alt="The Literary Lantern"
+                style="
+                  width: 100%;
+                  height: 100%;
+                  object-fit: cover;
+                  display: block;
+                "
+              />
+            </div>
+            <div
+              style="
+                position: absolute;
+                bottom: -8px;
+                right: -8px;
+                background: var(--purple);
+                color: #fff;
+                font-size: 0.65rem;
+                font-weight: 700;
+                letter-spacing: 0.12em;
+                text-transform: uppercase;
+                padding: 5px 12px;
+                border-radius: 100px;
+              "
+            >
+              Est. 2025
+            </div>
+          </div>
+
+          <div class="bookshelf" style="width: 100%">
+            <div class="shelf-book">
+              <div class="spine sp-p"></div>
+              <div class="book-genre" style="color: var(--purple)">
+                Latest Session
+              </div>
+              <div class="book-title">March Book Discussion</div>
+              <div class="book-meta">Saturday, March 2025</div>
+            </div>
+            <div class="shelf-book">
+              <div class="spine sp-pk"></div>
+              <div class="book-genre" style="color: var(--pink-dark)">
+                Event
+              </div>
+              <div class="book-title">Poetry &amp; Pages Evening</div>
+              <div class="book-meta">Open mic + readings</div>
+            </div>
+            <div class="shelf-book">
+              <div class="spine sp-b"></div>
+              <div class="book-genre" style="color: var(--blue-dark)">
+                Upcoming
+              </div>
+              <div class="book-title">April Session — TBA</div>
+              <div class="book-meta">Stay tuned on Instagram</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     ABOUT
+     ============================================================ -->
+    <section id="about">
+      <div class="about-l">
+        <div class="sec-hdr">
+          <span class="sec-tag">§ 01</span>
+          <h2 class="sec-title">Who we <em>are</em></h2>
+        </div>
+        <p class="about-body">
+          <strong>The Literary Lantern (Litlan)</strong> is a book club rooted
+          in the belief that stories are not just things we read — they are
+          spaces we inhabit, questions we carry, and conversations that keep us
+          awake.
+        </p>
+        <p class="about-body">
+          We gather every other Saturday for sessions that feel less like
+          meetings and more like evenings spent with good company and better
+          books. Whether it's fiction that guts you, non-fiction that shakes
+          you, or poetry that says exactly what you couldn't — there's a seat at
+          the table.
+        </p>
+        <blockquote class="about-quote">
+          "A club where readers, thinkers and dreamers find solace."
+        </blockquote>
+      </div>
+
+      <div class="about-r">
+        <div class="stat-card">
+          <div class="stat-icon si-y">📅</div>
+          <div>
+            <div class="stat-num">2×</div>
+            <div class="stat-lbl">Sessions per month, every Saturday</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon si-p">📚</div>
+          <div>
+            <div class="stat-num">Sessions</div>
+            <div class="stat-lbl">Deep dives into our current book pick</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon si-pk">✨</div>
+          <div>
+            <div class="stat-num">Events</div>
+            <div class="stat-lbl">Open mics, talks &amp; literary evenings</div>
+          </div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-icon si-b">✉️</div>
+          <div>
+            <div class="stat-num">Newsletter</div>
+            <div class="stat-lbl">Stories, picks &amp; notes from the club</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     NEWSLETTER
+     ============================================================ -->
+    <section id="newsletter">
+      <div style="padding: 80px 60px 0; background: var(--parchment)">
+        <div class="sec-hdr">
+          <span class="sec-tag">§ 02</span>
+          <h2 class="sec-title">The <em>Newsletter</em></h2>
+        </div>
+      </div>
+
+      <div
+        class="nl-grid"
+        style="padding: 0 60px 80px; background: var(--parchment)"
+      >
+        <div class="nl-issues" id="nl-issues">
+          <div class="issue-card">
+            <div class="iss-num in-p">#01</div>
+            <div>
+              <div class="iss-meta">Issue 01 · March 2025</div>
+              <div class="iss-title">First light — why we started Litlan</div>
+              <div class="iss-preview">
+                On the very first session, the nerves, the books we almost
+                chose, and what it felt like to finally sit in a circle and
+                just… read together.
+              </div>
+              <span class="iss-tag it-p">Newsletter</span>
+            </div>
+          </div>
+          <div class="issue-card">
+            <div class="iss-num in-pk">#02</div>
+            <div>
+              <div class="iss-meta">Issue 02 · Coming Soon</div>
+              <div class="iss-title">Add your next issue title here</div>
+              <div class="iss-preview">
+                Write a short preview of what this issue covers — a teaser that
+                makes readers want to subscribe.
+              </div>
+              <span class="iss-tag it-pk">Newsletter</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sub-box">
+          <div class="sub-inner">
+            <div class="sub-ey">The Litlan Letter</div>
+            <h3 class="sub-title">Words in your <em>inbox</em></h3>
+            <p class="sub-desc">
+              Book picks, session recaps, event announcements and little notes
+              from the club. No spam. Just stories.
+            </p>
+            <div class="sub-form">
+              <input
+                class="sub-input"
+                type="text"
+                placeholder="Your name"
+                id="sub-name"
+              />
+              <input
+                class="sub-input"
+                type="email"
+                placeholder="your@email.com"
+                id="sub-email"
+              />
+              <button class="sub-btn" onclick="handleSubscribe()">
+                Subscribe to the Letter →
+              </button>
+            </div>
+            <p class="sub-note">Free forever · No spam · Unsubscribe anytime</p>
+            <div class="sub-perks">
+              <div class="sub-perk">
+                <span class="perk-dot"></span>Monthly book picks &amp; session
+                recaps
+              </div>
+              <div class="sub-perk">
+                <span class="perk-dot"></span>Early event invitations
+              </div>
+              <div class="sub-perk">
+                <span class="perk-dot"></span>Notes &amp; essays from Litlan
+                members
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     ARCHIVE
+     ============================================================ -->
+    <section id="archive">
+      <div class="sec-hdr">
+        <span class="sec-tag">§ 03</span>
+        <h2 class="sec-title">The <em>Archive</em></h2>
+      </div>
+
+      <div class="arch-tabs">
+        <button
+          class="arch-tab active"
+          onclick="switchArchive('sessions', this)"
+        >
+          Litlan Sessions
+        </button>
+        <button class="arch-tab" onclick="switchArchive('events', this)">
+          Litlan Events
+        </button>
+      </div>
+
+      <div class="arch-panel active" id="panel-sessions">
+        <div class="arch-grid">
+          <div class="arch-card">
+            <div class="arch-img">📖</div>
+            <div class="arch-body">
+              <div class="arch-date">March 2025</div>
+              <div class="arch-card-title">
+                Session 01 — Add your book title
+              </div>
+              <div class="arch-desc">
+                A note about the session — what was discussed, what moved the
+                group. Add your text and photos here.
+              </div>
+              <span class="arch-badge ab-p">Session</span>
+            </div>
+          </div>
+          <div class="arch-card">
+            <div class="arch-img">📖</div>
+            <div class="arch-body">
+              <div class="arch-date">February 2025</div>
+              <div class="arch-card-title">
+                Session 02 — Add your book title
+              </div>
+              <div class="arch-desc">
+                Add a short description of what the group read and discussed at
+                this session.
+              </div>
+              <span class="arch-badge ab-p">Session</span>
+            </div>
+          </div>
+          <div class="arch-empty">
+            <div class="arch-empty-inner">
+              <div class="plus">＋</div>
+              More sessions appear here
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="arch-panel" id="panel-events">
+        <div class="arch-grid">
+          <div class="arch-card">
+            <div class="arch-img">🌸</div>
+            <div class="arch-body">
+              <div class="arch-date">2025</div>
+              <div class="arch-card-title">Event — Add your event name</div>
+              <div class="arch-desc">
+                Describe the event — who came, what happened, what made it
+                special.
+              </div>
+              <span class="arch-badge ab-pk">Event</span>
+            </div>
+          </div>
+          <div class="arch-empty">
+            <div class="arch-empty-inner">
+              <div class="plus">＋</div>
+              Events appear here as you add them
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     CALENDAR
+     ============================================================ -->
+    <section id="calendar">
+      <div class="sec-hdr">
+        <span class="sec-tag">§ 04</span>
+        <h2 class="sec-title">What's <em>on</em></h2>
+      </div>
+
+      <div class="cal-grid" id="cal-grid">
+        <div class="cal-card past">
+          <div class="cal-date cd-p">
+            <span class="cal-month">Jan</span><span class="cal-day">11</span>
+          </div>
+          <div>
+            <div class="cal-type">Session · Past</div>
+            <div class="cal-title">Session 01 — First gathering</div>
+            <div class="cal-detail">📍 Venue TBC · 4:00 PM</div>
+            <span class="past-badge">Completed</span>
+          </div>
+        </div>
+        <div class="cal-card past">
+          <div class="cal-date cd-pk">
+            <span class="cal-month">Feb</span><span class="cal-day">22</span>
+          </div>
+          <div>
+            <div class="cal-type">Session · Past</div>
+            <div class="cal-title">Session 02 — February reads</div>
+            <div class="cal-detail">📍 Venue TBC · 4:00 PM</div>
+            <span class="past-badge">Completed</span>
+          </div>
+        </div>
+        <div class="cal-card">
+          <div class="cal-date cd-y">
+            <span class="cal-month">Apr</span><span class="cal-day">05</span>
+          </div>
+          <div>
+            <div class="cal-type">Session · Upcoming</div>
+            <div class="cal-title">April Reading Session</div>
+            <div class="cal-detail">📍 Location TBA · 4:00 PM</div>
+          </div>
+        </div>
+        <div class="cal-card">
+          <div class="cal-date cd-b">
+            <span class="cal-month">Apr</span><span class="cal-day">19</span>
+          </div>
+          <div>
+            <div class="cal-type">Session · Upcoming</div>
+            <div class="cal-title">April Reading Session II</div>
+            <div class="cal-detail">📍 Location TBA · 4:00 PM</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cal-note">
+        <span>📅</span>
+        <span
+          >Sessions every other Saturday. Follow
+          <a
+            href="https://www.instagram.com/thelitlan_/"
+            target="_blank"
+            style="color: var(--blue-dark); font-weight: 600"
+            >@thelitlan_</a
+          >
+          for exact dates &amp; venue updates.</span
+        >
+      </div>
+    </section>
+
+    <!-- ============================================================
+     MEMBERSHIP
+     ============================================================ -->
+    <section id="membership">
+      <div class="mem-l">
+        <div class="sec-hdr">
+          <span class="sec-tag">§ 05</span>
+          <h2 class="sec-title">Be a <em>Lantern</em></h2>
+        </div>
+        <p class="mem-desc">
+          Joining Litlan means joining a community that takes books seriously —
+          and has a wonderful time doing it. Fill out our membership form and
+          we'll be in touch.
+        </p>
+        <ul class="perks">
+          <li class="perk">
+            <span class="pk-dot pkd-p">✓</span>Access to all bi-monthly reading
+            sessions
+          </li>
+          <li class="perk">
+            <span class="pk-dot pkd-pk">✓</span>Invitations to exclusive Litlan
+            events
+          </li>
+          <li class="perk">
+            <span class="pk-dot pkd-b">✓</span>The Litlan newsletter straight to
+            your inbox
+          </li>
+          <li class="perk">
+            <span class="pk-dot pkd-y">✓</span>A community of readers, thinkers
+            &amp; dreamers
+          </li>
+        </ul>
+        <a
+          href="https://forms.gle/eLTVVYQGRGj2C8AK8"
+          target="_blank"
+          class="btn-p"
+          style="width: fit-content"
+          >Fill Membership Form →</a
+        >
+      </div>
+
+      <div class="mem-r">
+        <span
+          style="
+            font-size: 0.68rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.42);
+          "
+          >Join Us</span
+        >
+        <div class="mem-big">
+          Pull up a chair.<br /><em>Bring a bookmark.</em>
+        </div>
+        <p class="mem-sub">
+          We welcome everyone — new readers, voracious readers, readers who
+          haven't read in a while. The only requirement is curiosity.
+        </p>
+        <a
+          href="https://forms.gle/eLTVVYQGRGj2C8AK8"
+          target="_blank"
+          class="mem-cta"
+          >📋 Membership Form</a
+        >
+        <p class="mem-note">Free to join · Kathmandu-based</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+     FOOTER
+     ============================================================ -->
+    <footer>
+      <div class="ft-nl">
+        <div>
+          <div class="ft-nl-ey">The Litlan Letter</div>
+          <h3 class="ft-nl-title">Stay in the <em>story</em></h3>
+          <p class="ft-nl-desc">
+            Session recaps, book picks, event news and little notes from the
+            club — delivered warmly to your inbox.
+          </p>
+          <div class="ft-form">
+            <input
+              class="ft-input"
+              type="email"
+              placeholder="your@email.com"
+              id="footer-email"
+            />
+            <button class="ft-btn" onclick="handleFooterSub()">
+              Subscribe
+            </button>
+          </div>
+        </div>
+        <div class="ft-issues-box">
+          <div class="ft-issues-lbl">Recent issues</div>
+          <a href="#newsletter" class="ft-iss-row">
+            <div class="ft-iss-num in-p">#01</div>
+            <div>
+              <div class="ft-iss-t">First light — why we started Litlan</div>
+              <div class="ft-iss-d">March 2025</div>
+            </div>
+            <span class="ft-iss-arr">→</span>
+          </a>
+          <a href="#newsletter" class="ft-iss-row">
+            <div class="ft-iss-num in-pk">#02</div>
+            <div>
+              <div class="ft-iss-t">Issue 02 title here</div>
+              <div class="ft-iss-d">Coming soon</div>
+            </div>
+            <span class="ft-iss-arr">→</span>
+          </a>
+          <a href="#newsletter" class="ft-iss-row">
+            <div class="ft-iss-num in-b">#03</div>
+            <div>
+              <div class="ft-iss-t">Issue 03 title here</div>
+              <div class="ft-iss-d">Coming soon</div>
+            </div>
+            <span class="ft-iss-arr">→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="ft-links">
+        <div>
+          <div class="ft-brand-logo">
+            <span class="ft-flame"
+              ><img src="OFFICIAL LOGO.png" alt="Litlan"
+            /></span>
+            The Literary Lantern
+          </div>
+          <p class="ft-brand-p">
+            A club where readers, thinkers and dreamers find solace. Sessions
+            every other Saturday, Kathmandu.
+          </p>
+        </div>
+        <div class="ft-col">
+          <div class="ft-col-t">Navigate</div>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#newsletter">Newsletter</a></li>
+            <li><a href="#archive">Archive</a></li>
+            <li><a href="#calendar">Calendar</a></li>
+            <li><a href="#membership">Join Us</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <div class="ft-col-t">Join</div>
+          <ul>
+            <li>
+              <a href="https://forms.gle/eLTVVYQGRGj2C8AK8" target="_blank"
+                >Membership Form</a
+              >
+            </li>
+            <li>
+              <a href="https://linktr.ee/thelitlan25" target="_blank"
+                >Linktree</a
+              >
+            </li>
+            <li><a href="mailto:thelitlan25@gmail.com">Email Us</a></li>
+          </ul>
+        </div>
+        <div class="ft-col">
+          <div class="ft-col-t">Follow</div>
+          <div class="ft-socials">
+            <a
+              href="https://www.instagram.com/thelitlan_/"
+              target="_blank"
+              class="ft-soc"
+            >
+              <div class="ft-soc-icon soc-ig">📸</div>
+              <div>
+                <div class="ft-soc-name">Instagram</div>
+                <div class="ft-soc-handle">@thelitlan_</div>
+              </div>
+            </a>
+            <a
+              href="https://www.tiktok.com/@thelitlan_"
+              target="_blank"
+              class="ft-soc"
+            >
+              <div class="ft-soc-icon soc-tt" style="color: #fff">🎵</div>
+              <div>
+                <div class="ft-soc-name">TikTok</div>
+                <div class="ft-soc-handle">@thelitlan_</div>
+              </div>
+            </a>
+            <a href="mailto:thelitlan25@gmail.com" class="ft-soc">
+              <div class="ft-soc-icon soc-em">✉️</div>
+              <div>
+                <div class="ft-soc-name">Email</div>
+                <div class="ft-soc-handle">thelitlan25@gmail.com</div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="ft-bottom">
+        <p>
+          © 2025 The Literary Lantern · All rights reserved · Kathmandu, Nepal
+        </p>
+        <div class="ft-dots">
+          <div class="fd" style="background: var(--yellow)"></div>
+          <div class="fd" style="background: var(--purple)"></div>
+          <div class="fd" style="background: var(--pink)"></div>
+          <div class="fd" style="background: var(--blue)"></div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ============================================================
+     ADMIN PANEL
+     ============================================================ -->
+    <div id="admin-overlay" onclick="handleOverlayClick(event)">
+      <div class="admin-modal">
+        <div id="login-screen">
+          <div class="admin-hdr">
+            <h2>🔒 Admin Panel</h2>
+            <button class="admin-close" onclick="closeAdmin()">✕</button>
+          </div>
+          <div style="padding: 40px 30px">
+            <div class="login-title">
+              <img
+                src="OFFICIAL LOGO.png"
+                alt=""
+                style="
+                  width: 28px;
+                  height: 28px;
+                  border-radius: 50%;
+                  object-fit: cover;
+                  vertical-align: middle;
+                  margin-right: 8px;
+                "
+              />
+              Team Login
+            </div>
+            <div class="login-sub">
+              Enter your admin password to access the panel.
+            </div>
+            <div class="form-g">
+              <label class="form-lbl">Password</label>
+              <input
+                class="form-in"
+                type="password"
+                id="admin-pw"
+                placeholder="Enter password"
+                onkeydown="if (event.key === 'Enter') checkLogin();"
+              />
+            </div>
+            <button class="login-btn" onclick="checkLogin()">
+              Enter Panel →
+            </button>
+            <p class="adm-note" style="margin-top: 16px">
+              Default password: <strong>litlan2025</strong> — change this before
+              going live.
+            </p>
+          </div>
+        </div>
+
+        <div id="panel-screen" style="display: none">
+          <div class="admin-hdr">
+            <h2>✍️ Litlan Admin</h2>
+            <button class="admin-close" onclick="closeAdmin()">✕</button>
+          </div>
+          <div class="admin-tabs">
+            <button
+              class="admin-tab active"
+              onclick="switchAdminTab('nl', this)"
+            >
+              Newsletter
+            </button>
+            <button class="admin-tab" onclick="switchAdminTab('ev', this)">
+              Add Event
+            </button>
+            <button class="admin-tab" onclick="switchAdminTab('ss', this)">
+              Add Session
+            </button>
+            <button class="admin-tab" onclick="switchAdminTab('subs', this)">
+              Subscribers
+            </button>
+          </div>
+          <div class="admin-body">
+            <!-- Newsletter -->
+            <div class="adm-panel active" id="adm-nl">
+              <div class="form-g">
+                <label class="form-lbl">Issue Number</label
+                ><input
+                  class="form-in"
+                  type="text"
+                  placeholder="e.g. 03"
+                  id="nl-num"
+                />
+              </div>
+              <div class="form-g">
+                <label class="form-lbl">Issue Title</label
+                ><input
+                  class="form-in"
+                  type="text"
+                  placeholder="e.g. On the books that changed us"
+                  id="nl-title"
+                />
+              </div>
+              <div class="form-g">
+                <label class="form-lbl">Date</label
+                ><input class="form-in" type="month" id="nl-date" />
+              </div>
+              <div class="form-g">
+                <label class="form-lbl">Preview Text</label
+                ><input
+                  class="form-in"
+                  type="text"
+                  placeholder="A short teaser..."
+                  id="nl-preview"
+                />
+              </div>
+              <div class="form-g">
+                <label class="form-lbl">Full Content</label
+                ><textarea
+                  class="form-ta"
+                  id="nl-content"
+                  style="min-height: 180px"
+                  placeholder="Write your newsletter here..."
+                ></textarea>
+              </div>
+              <button class="adm-btn" onclick="publishNL()">
+                Publish Issue →
+              </button>
+              <p class="adm-note">
+                Adds the issue to the site. Connect Beehiiv/Mailchimp later to
+                also email subscribers.
+              </p>
+            </div>
+
+            <!-- Add Event -->
+            <div class="adm-panel" id="adm-ev">
+              <div class="form-row">
+                <div class="form-g">
+                  <label class="form-lbl">Event Name</label
+                  ><input
+                    class="form-in"
+                    type="text"
+                    placeholder="e.g. Poetry Evening"
+                    id="ev-name"
+                  />
+                </div>
+                <div class="form-g">
+                  <label class="form-lbl">Date</label
+                  ><input class="form-in" type="date" id="ev-date" />
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="form-g">
+                  <label class="form-lbl">Time</label
+                  ><input class="form-in" type="time" id="ev-time" />
+                </div>
+                <div class="form-g">
+                  <label class="form-lbl">Location</label
+                  ><input
+                    class="form-in"
+                    type="text"
+                    placeholder="e.g. Kathmandu"
+                    id="ev-loc"
+                  />
+                </div>
+              </div>
+              <div class="form-g">
+                <label class="form-lbl">Description</label
+                ><textarea
+                  class="form-ta"
+                  placeholder="Describe the event..."
+                  id="ev-desc"
+                ></textarea>
+              </div>
+              <div class="form-g">
+                <label class="form-lbl">Type</label
+                ><select class="form-sel" id="ev-type">
+                  <option value="event">Event</option>
+                  <option value="session">Session</option>
+                </select>
+              </div>
+              <button class="adm-btn" onclick="addEvent()">
+                Add to Calendar →
+              </button>
+              <p class="adm-note">
+                Adds to the calendar. Google Calendar auto-sync can be connected
+                later.
+              </p>
+            </div>
+
+            <!-- Add Session -->
+            <div class="adm-panel" id="adm-ss">
+              <div class="form-row">
+                <div class="form-g">
+                  <label class="form-lbl">Title / Book</label
+                  ><input
+                    class="form-in"
+                    type="text"
+                    placeholder="e.g. Session 03 — Normal People"
+                    id="ss-title"
+                  />
+                </div>
+                <div class="form-g">
+                  <label class="form-lbl">Date</label
+                  ><input class="form-in" type="month" id="ss-date" />
+                </div>
+              </div>
+              <div class="form-g">
+                <label class="form-lbl">Description</label
+                ><textarea
+                  class="form-ta"
+                  placeholder="What was discussed, what moved the group..."
+                  id="ss-desc"
+                ></textarea>
+              </div>
+              <div class="form-g">
+                <label class="form-lbl">Type</label
+                ><select class="form-sel" id="ss-type">
+                  <option value="sessions">Session</option>
+                  <option value="events">Event</option>
+                </select>
+              </div>
+              <button class="adm-btn" onclick="addArchive()">
+                Add to Archive →
+              </button>
+              <p class="adm-note">
+                To add photos: upload to Cloudinary/ImgBB and replace the emoji
+                with an img tag.
+              </p>
+            </div>
+
+            <!-- Subscribers -->
+            <div class="adm-panel" id="adm-subs">
+              <p
+                style="
+                  font-size: 0.87rem;
+                  color: var(--ink-m);
+                  margin-bottom: 18px;
+                  line-height: 1.7;
+                "
+              >
+                Emails collected from the signup form. Stored in localStorage —
+                connect Beehiiv when ready to scale.
+              </p>
+              <div
+                id="sub-list"
+                style="
+                  font-size: 0.84rem;
+                  color: var(--ink-m);
+                  line-height: 1.8;
+                  background: var(--cream-2);
+                  border-radius: 8px;
+                  padding: 14px;
+                  min-height: 70px;
+                  font-family: monospace;
+                "
+              ></div>
+              <div style="display: flex; gap: 10px; margin-top: 14px">
+                <button class="adm-btn" onclick="loadSubs()">Refresh</button>
+                <button
+                  onclick="exportSubs()"
+                  style="
+                    background: var(--blue);
+                    color: #fff;
+                    border: none;
+                    border-radius: 7px;
+                    padding: 12px 18px;
+                    font-family: &quot;DM Sans&quot;, sans-serif;
+                    font-size: 0.84rem;
+                    font-weight: 600;
+                    cursor: pointer;
+                  "
+                >
+                  Export CSV
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast"></div>
+
+    <!-- Script loaded last -->
+    <script src="homepage.js"></script>
+  </body>
+</html>
